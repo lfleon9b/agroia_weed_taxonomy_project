@@ -1,0 +1,119 @@
+{
+  "_metadata": {
+    "queue_id": "B",
+    "description": "Crop weeds - grasses and known agricultural impact",
+    "total_entries": 12,
+    "status": "pending",
+    "created": "2026-01-13"
+  },
+  "entries": [
+    {
+      "weed_id": "chepica_del_sur",
+      "common_name": "Chépica del sur",
+      "scientific_name": "Agrostis sp.",
+      "genus": "Agrostis",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "crop_weed_or_grass"
+    },
+    {
+      "weed_id": "festuca_spp",
+      "common_name": "Festuca",
+      "scientific_name": "Festuca spp.",
+      "genus": "Festuca",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "crop_weed_or_grass"
+    },
+    {
+      "weed_id": "cebada_voluntaria",
+      "common_name": "Cebada voluntaria",
+      "scientific_name": "Hordeum spp.",
+      "genus": "Hordeum",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "crop_weed_or_grass"
+    },
+    {
+      "weed_id": "hierba_del_chancho",
+      "common_name": "Hierba del chancho",
+      "scientific_name": "Hypochaeris radicata",
+      "genus": "Hypochaeris",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "crop_weed_or_grass"
+    },
+    {
+      "weed_id": "don_diego_de_la_noche",
+      "common_name": "Don Diego de la noche",
+      "scientific_name": "Oenothera stricta",
+      "genus": "Oenothera",
+      "family": "Onagraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "crop_weed_or_grass"
+    },
+    {
+      "weed_id": "pennisetum_spp",
+      "common_name": "Kikuyo",
+      "scientific_name": "Pennisetum spp.",
+      "genus": "Pennisetum",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "crop_weed_or_grass"
+    },
+    {
+      "weed_id": "romaza",
+      "common_name": "Romaza",
+      "scientific_name": "Rumex crispus",
+      "genus": "Rumex",
+      "family": "Polygonaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "crop_weed_or_grass"
+    },
+    {
+      "weed_id": "tomatillo",
+      "common_name": "Tomatillo",
+      "scientific_name": "Solanum nigrum",
+      "genus": "Solanum",
+      "family": "Solanaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "crop_weed_or_grass"
+    },
+    {
+      "weed_id": "trigo_voluntario",
+      "common_name": "Trigo voluntario",
+      "scientific_name": "Triticum spp.",
+      "genus": "Triticum",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "crop_weed_or_grass"
+    },
+    {
+      "weed_id": "veronica",
+      "common_name": "Verónica",
+      "scientific_name": "Veronica arvensis",
+      "genus": "Veronica",
+      "family": "Plantaginaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "crop_weed_or_grass"
+    },
+    {
+      "weed_id": "arvejilla",
+      "common_name": "Arvejilla",
+      "scientific_name": "Vicia sativa",
+      "genus": "Vicia",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "crop_weed_or_grass"
+    },
+    {
+      "weed_id": "vulpia",
+      "common_name": "Vulpia",
+      "scientific_name": "Vulpia spp.",
+      "genus": "Vulpia",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "crop_weed_or_grass"
+    }
+  ]
+}

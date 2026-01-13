@@ -1,0 +1,389 @@
+{
+  "_metadata": {
+    "queue_id": "A",
+    "description": "High priority - resistance-prone genera (Lolium, Avena, Echinochloa, etc.)",
+    "total_entries": 42,
+    "status": "pending",
+    "created": "2026-01-13"
+  },
+  "entries": [
+    {
+      "weed_id": "amaranthus_deflexus",
+      "common_name": "Bledo",
+      "scientific_name": "Amaranthus deflexus",
+      "genus": "Amaranthus",
+      "family": "Amaranthaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "amaranthus_hybridus",
+      "common_name": "Bledo",
+      "scientific_name": "Amaranthus hybridus",
+      "genus": "Amaranthus",
+      "family": "Amaranthaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "amaranthus_retroflexus",
+      "common_name": "Bledo",
+      "scientific_name": "Amaranthus retroflexus",
+      "genus": "Amaranthus",
+      "family": "Amaranthaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "bledo",
+      "common_name": "Bledo",
+      "scientific_name": "Amaranthus spp.",
+      "genus": "Amaranthus",
+      "family": "Amaranthaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "amaranthus_viridis",
+      "common_name": "Bledo",
+      "scientific_name": "Amaranthus viridis",
+      "genus": "Amaranthus",
+      "family": "Amaranthaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "teatina",
+      "common_name": "Teatina",
+      "scientific_name": "Avena barbata",
+      "genus": "Avena",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "avenilla",
+      "common_name": "Avenilla",
+      "scientific_name": "Avena fatua",
+      "genus": "Avena",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "bromo",
+      "common_name": "Bromo",
+      "scientific_name": "Bromus spp.",
+      "genus": "Bromus",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "quinguilla",
+      "common_name": "Quinguilla",
+      "scientific_name": "Chenopodium album",
+      "genus": "Chenopodium",
+      "family": "Amaranthaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "chenopodium_ambrosioides",
+      "common_name": "Paico",
+      "scientific_name": "Chenopodium ambrosioides",
+      "genus": "Chenopodium",
+      "family": "Amaranthaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "chenopodium_multifidum",
+      "common_name": "Paico",
+      "scientific_name": "Chenopodium multifidum",
+      "genus": "Chenopodium",
+      "family": "Amaranthaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "conyza_bonariensis",
+      "common_name": "Coniza",
+      "scientific_name": "Conyza bonariensis",
+      "genus": "Conyza",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "conyza_canadensis",
+      "common_name": "Coniza",
+      "scientific_name": "Conyza canadensis",
+      "genus": "Conyza",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "conyza_floribunda",
+      "common_name": "Coniza",
+      "scientific_name": "Conyza floribunda",
+      "genus": "Conyza",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "chepica",
+      "common_name": "Chépica",
+      "scientific_name": "Cynodon dactylon",
+      "genus": "Cynodon",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "pata_de_gallina",
+      "common_name": "Pata de gallina",
+      "scientific_name": "Digitaria sanguinalis",
+      "genus": "Digitaria",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "hualcacho",
+      "common_name": "Hualcacho",
+      "scientific_name": "Echinochloa spp.",
+      "genus": "Echinochloa",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "eleusine_indica",
+      "common_name": "Pasto alambre",
+      "scientific_name": "Eleusine indica",
+      "genus": "Eleusine",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "pasto_alambre",
+      "common_name": "Pasto alambre",
+      "scientific_name": "Eleusine spp.",
+      "genus": "Eleusine",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "eleusine_tristachya",
+      "common_name": "Pasto alambre",
+      "scientific_name": "Eleusine tristachya",
+      "genus": "Eleusine",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "lechuguilla",
+      "common_name": "Lechuguilla",
+      "scientific_name": "Lactuca serriola",
+      "genus": "Lactuca",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "ballica_anual",
+      "common_name": "Ballica anual",
+      "scientific_name": "Lolium multiflorum",
+      "genus": "Lolium",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "ballica_inglesa",
+      "common_name": "Ballica inglesa",
+      "scientific_name": "Lolium perenne",
+      "genus": "Lolium",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "ballica_wimera",
+      "common_name": "Ballica wimera",
+      "scientific_name": "Lolium rigidum",
+      "genus": "Lolium",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "ballica",
+      "common_name": "Ballica",
+      "scientific_name": "Lolium spp.",
+      "genus": "Lolium",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "cizana",
+      "common_name": "Cizaña",
+      "scientific_name": "Lolium temulentum",
+      "genus": "Lolium",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "chepica_gigante",
+      "common_name": "Chépica gigante",
+      "scientific_name": "Paspalum dilatatum",
+      "genus": "Paspalum",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "paspalum_distichum",
+      "common_name": "Chépica blanca",
+      "scientific_name": "Paspalum distichum",
+      "genus": "Paspalum",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "falaris",
+      "common_name": "Falaris",
+      "scientific_name": "Phalaris spp.",
+      "genus": "Phalaris",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "pasto_piojillo",
+      "common_name": "Pasto piojillo",
+      "scientific_name": "Poa annua",
+      "genus": "Poa",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "poa",
+      "common_name": "Poa",
+      "scientific_name": "Poa annua",
+      "genus": "Poa",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "rabano_silvestre",
+      "common_name": "Rábano silvestre",
+      "scientific_name": "Raphanus raphanistrum",
+      "genus": "Raphanus",
+      "family": "Brassicaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "rabano",
+      "common_name": "Rábano",
+      "scientific_name": "Raphanus sativus",
+      "genus": "Raphanus",
+      "family": "Brassicaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "senecio",
+      "common_name": "Senecio",
+      "scientific_name": "Senecio spp.",
+      "genus": "Senecio",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "hierba_cana",
+      "common_name": "Hierba cana",
+      "scientific_name": "Senecio vulgaris",
+      "genus": "Senecio",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "setaria_glauca",
+      "common_name": "Pega-pega",
+      "scientific_name": "Setaria glauca",
+      "genus": "Setaria",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "setaria_parviflora",
+      "common_name": "Pega-pega",
+      "scientific_name": "Setaria parviflora",
+      "genus": "Setaria",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "pegapega",
+      "common_name": "Pega-pega",
+      "scientific_name": "Setaria verticillata",
+      "genus": "Setaria",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "setaria_viridis",
+      "common_name": "Pega-pega",
+      "scientific_name": "Setaria viridis",
+      "genus": "Setaria",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "nilhue",
+      "common_name": "Ñilhue",
+      "scientific_name": "Sonchus spp.",
+      "genus": "Sonchus",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "sorgo",
+      "common_name": "Sorgo",
+      "scientific_name": "Sorghum bicolor",
+      "genus": "Sorghum",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    },
+    {
+      "weed_id": "maicillo",
+      "common_name": "Maicillo",
+      "scientific_name": "Sorghum halepense",
+      "genus": "Sorghum",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "resistance_prone_genus"
+    }
+  ]
+}

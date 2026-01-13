@@ -1,0 +1,19 @@
+{
+  "hrac_groups": [
+    {"group": 1, "moa": "ACCase inhibitors", "herbicides": ["clodinafop", "haloxyfop", "quizalofop", "pinoxaden", "fenoxaprop", "diclofop", "tralkoxydim", "clethodim", "sethoxydim", "tepraloxydim"], "resistance_risk": "high", "target_weeds": "grass"},
+    {"group": 2, "moa": "ALS inhibitors", "herbicides": ["metsulfuron", "iodosulfuron", "imazapyr", "pyroxsulam", "sulfosulfuron", "tribenuron", "thifensulfuron", "imazamox", "imazethapyr", "florasulam", "flumetsulam", "penoxsulam", "bispyribac"], "resistance_risk": "very_high", "target_weeds": "grass_and_broadleaf"},
+    {"group": 3, "moa": "Microtubule inhibitors", "herbicides": ["pendimethalin", "trifluralin", "prodiamine", "oryzalin"], "resistance_risk": "low", "target_weeds": "grass_and_broadleaf"},
+    {"group": 4, "moa": "Synthetic auxins", "herbicides": ["2,4-D", "MCPA", "dicamba", "fluroxypyr", "picloram", "triclopyr", "clopyralid", "aminopyralid", "halauxifen"], "resistance_risk": "low", "target_weeds": "broadleaf"},
+    {"group": 5, "moa": "PSII inhibitors (Serine 264)", "herbicides": ["metribuzin", "linuron", "terbuthylazine", "atrazine", "simazine", "prometryn", "diuron", "chlortoluron", "isoproturon"], "resistance_risk": "medium", "target_weeds": "grass_and_broadleaf"},
+    {"group": 6, "moa": "PSII inhibitors (Histidine 215)", "herbicides": ["bromoxynil", "bentazon", "pyridate"], "resistance_risk": "low", "target_weeds": "broadleaf"},
+    {"group": 7, "moa": "PSII inhibitors (different binding)", "herbicides": ["propanil"], "resistance_risk": "medium", "target_weeds": "grass_and_broadleaf"},
+    {"group": 9, "moa": "EPSP synthase inhibitors", "herbicides": ["glyphosate"], "resistance_risk": "high", "target_weeds": "all"},
+    {"group": 10, "moa": "Glutamine synthetase inhibitors", "herbicides": ["glufosinate"], "resistance_risk": "low", "target_weeds": "all"},
+    {"group": 12, "moa": "Carotenoid biosynthesis (PDS)", "herbicides": ["diflufenican", "picolinafen", "fluridone"], "resistance_risk": "low", "target_weeds": "broadleaf"},
+    {"group": 13, "moa": "DOXP synthase inhibitors", "herbicides": ["clomazone"], "resistance_risk": "low", "target_weeds": "grass_and_broadleaf"},
+    {"group": 14, "moa": "PPO inhibitors", "herbicides": ["saflufenacil", "carfentrazone", "sulfentrazone", "flumioxazin", "oxyfluorfen", "oxadiazon"], "resistance_risk": "low", "target_weeds": "broadleaf"},
+    {"group": 15, "moa": "VLCFA inhibitors", "herbicides": ["metolachlor", "pyroxasulfone", "flufenacet", "acetochlor", "alachlor", "dimethenamid", "pethoxamid", "prosulfocarb"], "resistance_risk": "low", "target_weeds": "grass_and_broadleaf"},
+    {"group": 22, "moa": "PSI electron diverters", "herbicides": ["paraquat", "diquat"], "resistance_risk": "medium", "target_weeds": "all"},
+    {"group": 27, "moa": "HPPD inhibitors", "herbicides": ["mesotrione", "tembotrione", "topramezone", "isoxaflutole", "bicyclopyrone"], "resistance_risk": "low", "target_weeds": "broadleaf"}
+  ]
+}

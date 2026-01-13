@@ -1,0 +1,153 @@
+{
+  "_metadata": {
+    "description": "Documented herbicide resistance cases in Chile",
+    "source": "weedscience.org, INIA Chile",
+    "last_updated": "2026-01-13"
+  },
+  "confirmed_cases": [
+    {
+      "scientific_name": "Lolium multiflorum",
+      "common_name": "Ballica italiana",
+      "hrac_groups": [1, 2],
+      "first_year": 2007,
+      "regions": ["Ñuble", "Biobío", "Araucanía", "Los Ríos"],
+      "crops": ["trigo", "cebada", "avena"],
+      "notes": "Multiple resistance. Cross-resistance within Group 1 common.",
+      "source": "weedscience.org"
+    },
+    {
+      "scientific_name": "Lolium perenne",
+      "common_name": "Ballica inglesa",
+      "hrac_groups": [1, 2],
+      "first_year": 2010,
+      "regions": ["Biobío", "Araucanía", "Los Ríos", "Los Lagos"],
+      "crops": ["praderas", "trigo"],
+      "notes": "ACCase and ALS resistance confirmed.",
+      "source": "weedscience.org"
+    },
+    {
+      "scientific_name": "Lolium rigidum",
+      "common_name": "Ballica wimera",
+      "hrac_groups": [1, 2],
+      "first_year": 2008,
+      "regions": ["O'Higgins", "Maule"],
+      "crops": ["trigo", "cebada"],
+      "notes": "Originally from Mediterranean. Highly problematic.",
+      "source": "weedscience.org"
+    },
+    {
+      "scientific_name": "Avena fatua",
+      "common_name": "Avenilla",
+      "hrac_groups": [1, 2],
+      "first_year": 2005,
+      "regions": ["O'Higgins", "Maule", "Ñuble", "Biobío", "Araucanía"],
+      "crops": ["trigo", "cebada", "avena", "lentejas"],
+      "notes": "First documented grass resistance in Chile. Widespread.",
+      "source": "weedscience.org"
+    },
+    {
+      "scientific_name": "Echinochloa crus-galli",
+      "common_name": "Hualcacho",
+      "hrac_groups": [2, 7],
+      "first_year": 2012,
+      "regions": ["Maule", "Ñuble"],
+      "crops": ["arroz"],
+      "notes": "ALS and propanil resistance in rice systems.",
+      "source": "weedscience.org"
+    },
+    {
+      "scientific_name": "Raphanus raphanistrum",
+      "common_name": "Rábano silvestre",
+      "hrac_groups": [2],
+      "first_year": 2015,
+      "regions": ["Araucanía"],
+      "crops": ["canola", "trigo"],
+      "notes": "ALS inhibitor resistance confirmed.",
+      "source": "weedscience.org"
+    }
+  ],
+  "suspected_cases": [
+    {
+      "scientific_name": "Conyza bonariensis",
+      "common_name": "Coniza",
+      "hrac_groups": [9],
+      "status": "suspected",
+      "notes": "Glyphosate resistance confirmed in Argentina and Brazil. Monitor in Chile, especially in orchards and vineyards.",
+      "source": "regional_reports"
+    },
+    {
+      "scientific_name": "Conyza canadensis",
+      "common_name": "Coniza",
+      "hrac_groups": [9],
+      "status": "suspected",
+      "notes": "Glyphosate resistance widespread globally. High risk in Chilean no-till systems.",
+      "source": "regional_reports"
+    },
+    {
+      "scientific_name": "Amaranthus hybridus",
+      "common_name": "Bledo",
+      "hrac_groups": [2, 5],
+      "status": "suspected",
+      "notes": "ALS and PSII resistance confirmed in Brazil and Argentina. Monitor summer crops.",
+      "source": "regional_reports"
+    },
+    {
+      "scientific_name": "Sorghum halepense",
+      "common_name": "Maicillo",
+      "hrac_groups": [1, 9],
+      "status": "suspected",
+      "notes": "ACCase and glyphosate resistance in Argentina. Present in Chile but resistance status unknown.",
+      "source": "regional_reports"
+    },
+    {
+      "scientific_name": "Digitaria sanguinalis",
+      "common_name": "Pata de gallina",
+      "hrac_groups": [1],
+      "status": "suspected",
+      "notes": "ACCase resistance reported in South America. Monitor in orchards.",
+      "source": "regional_reports"
+    }
+  ],
+  "high_risk_genera": [
+    {
+      "genus": "Lolium",
+      "risk_level": "very_high",
+      "reason": "Multiple documented cases in Chile, global resistance problem"
+    },
+    {
+      "genus": "Avena",
+      "risk_level": "high",
+      "reason": "Documented resistance in Chile"
+    },
+    {
+      "genus": "Echinochloa",
+      "risk_level": "high",
+      "reason": "Documented resistance in Chile rice"
+    },
+    {
+      "genus": "Conyza",
+      "risk_level": "high",
+      "reason": "Global glyphosate resistance, present in Chile"
+    },
+    {
+      "genus": "Amaranthus",
+      "risk_level": "high",
+      "reason": "Resistance common in South America"
+    },
+    {
+      "genus": "Raphanus",
+      "risk_level": "medium",
+      "reason": "ALS resistance documented in Chile"
+    },
+    {
+      "genus": "Setaria",
+      "risk_level": "medium",
+      "reason": "ACCase resistance reported globally"
+    },
+    {
+      "genus": "Poa",
+      "risk_level": "medium",
+      "reason": "ALS resistance reported in South America"
+    }
+  ]
+}

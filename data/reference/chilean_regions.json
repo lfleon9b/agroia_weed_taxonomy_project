@@ -1,0 +1,61 @@
+{
+  "_metadata": {
+    "description": "Chilean administrative regions and agricultural zones",
+    "note": "Ordered north to south"
+  },
+  "regions": [
+    {"code": "AP", "name": "Arica y Parinacota", "agricultural_zone": "norte_grande", "main_crops": ["olivo", "tomate"]},
+    {"code": "TA", "name": "Tarapacá", "agricultural_zone": "norte_grande", "main_crops": []},
+    {"code": "AN", "name": "Antofagasta", "agricultural_zone": "norte_grande", "main_crops": []},
+    {"code": "AT", "name": "Atacama", "agricultural_zone": "norte_chico", "main_crops": ["uva_mesa", "olivo"]},
+    {"code": "CO", "name": "Coquimbo", "agricultural_zone": "norte_chico", "main_crops": ["uva_mesa", "palto", "citricos"]},
+    {"code": "VA", "name": "Valparaíso", "agricultural_zone": "central", "main_crops": ["palto", "uva_mesa", "citricos", "hortalizas"]},
+    {"code": "RM", "name": "Metropolitana", "agricultural_zone": "central", "main_crops": ["uva_vino", "hortalizas", "frutales"]},
+    {"code": "OH", "name": "O'Higgins", "agricultural_zone": "central", "main_crops": ["uva_vino", "manzana", "cerezo", "maiz", "trigo"]},
+    {"code": "ML", "name": "Maule", "agricultural_zone": "centro_sur", "main_crops": ["arroz", "trigo", "maiz", "uva_vino", "manzana", "arandano"]},
+    {"code": "NB", "name": "Ñuble", "agricultural_zone": "centro_sur", "main_crops": ["trigo", "avena", "lentejas", "arandano", "cerezo"]},
+    {"code": "BI", "name": "Biobío", "agricultural_zone": "centro_sur", "main_crops": ["trigo", "avena", "remolacha", "lupino", "papa"]},
+    {"code": "AR", "name": "Araucanía", "agricultural_zone": "sur", "main_crops": ["trigo", "avena", "lupino", "raps", "papa", "arandano"]},
+    {"code": "LR", "name": "Los Ríos", "agricultural_zone": "sur", "main_crops": ["trigo", "avena", "raps", "papa", "praderas"]},
+    {"code": "LL", "name": "Los Lagos", "agricultural_zone": "sur", "main_crops": ["papa", "praderas", "avena"]},
+    {"code": "AY", "name": "Aysén", "agricultural_zone": "austral", "main_crops": ["praderas"]},
+    {"code": "MA", "name": "Magallanes", "agricultural_zone": "austral", "main_crops": ["praderas"]}
+  ],
+  "agricultural_zones": {
+    "norte_grande": {
+      "description": "Desierto, agricultura limitada a oasis",
+      "climate": "hiperárido",
+      "main_weed_pressure": "low"
+    },
+    "norte_chico": {
+      "description": "Valles transversales, fruticultura",
+      "climate": "semiárido",
+      "main_weed_pressure": "medium"
+    },
+    "central": {
+      "description": "Clima mediterráneo, fruticultura y hortalizas",
+      "climate": "mediterráneo",
+      "main_weed_pressure": "high"
+    },
+    "centro_sur": {
+      "description": "Principal zona cerealera del país",
+      "climate": "mediterráneo_húmedo",
+      "main_weed_pressure": "very_high",
+      "key_weeds": ["Lolium", "Avena", "Raphanus", "Galium"]
+    },
+    "sur": {
+      "description": "Cereales, raps, papas, praderas",
+      "climate": "templado_lluvioso",
+      "main_weed_pressure": "high",
+      "key_weeds": ["Lolium", "Stellaria", "Rumex", "Cirsium"]
+    },
+    "austral": {
+      "description": "Ganadería extensiva, praderas",
+      "climate": "frío_lluvioso",
+      "main_weed_pressure": "medium"
+    }
+  },
+  "cereal_regions": ["O'Higgins", "Maule", "Ñuble", "Biobío", "Araucanía", "Los Ríos", "Los Lagos"],
+  "rice_regions": ["Maule", "Ñuble"],
+  "fruit_regions": ["Coquimbo", "Valparaíso", "Metropolitana", "O'Higgins", "Maule"]
+}

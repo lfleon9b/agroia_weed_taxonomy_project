@@ -1,0 +1,2081 @@
+{
+  "_metadata": {
+    "queue_id": "C",
+    "description": "Standard processing - verified taxonomy",
+    "total_entries": 230,
+    "status": "pending",
+    "created": "2026-01-13"
+  },
+  "entries": [
+    {
+      "weed_id": "abutilon_theophrasti",
+      "common_name": "Abutilon",
+      "scientific_name": "Abutilon theophrasti",
+      "genus": "Abutilon",
+      "family": "Malvaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "aromo",
+      "common_name": "Aromo",
+      "scientific_name": "Acacia dealbata",
+      "genus": "Acacia",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "acaena_argentea",
+      "common_name": "Cadillo",
+      "scientific_name": "Acaena argentea",
+      "genus": "Acaena",
+      "family": "Rosaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "acaena_ovalifolia",
+      "common_name": "Cadillo",
+      "scientific_name": "Acaena ovalifolia",
+      "genus": "Acaena",
+      "family": "Rosaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "acaena_pinnatifida",
+      "common_name": "Cadillo",
+      "scientific_name": "Acaena pinnatifida",
+      "genus": "Acaena",
+      "family": "Rosaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "mil_en_rama",
+      "common_name": "Mil en rama",
+      "scientific_name": "Achillea millefolium",
+      "genus": "Achillea",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "agrostemma_githago",
+      "common_name": "Cizaña púrpura",
+      "scientific_name": "Agrostemma githago",
+      "genus": "Agrostemma",
+      "family": "Caryophyllaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "agrostis_capillaris",
+      "common_name": "Pasto quila",
+      "scientific_name": "Agrostis capillaris",
+      "genus": "Agrostis",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "agrostis_stolonifera",
+      "common_name": "Chépica del sur",
+      "scientific_name": "Agrostis stolonifera",
+      "genus": "Agrostis",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "alisma_lanceolata",
+      "common_name": "Hualtata hoja angosta",
+      "scientific_name": "Alisma lanceolata",
+      "genus": "Alisma",
+      "family": "Alismataceae",
+      "weed_type": "aquatic",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "alisma_plantago_aquatica",
+      "common_name": "Hualtata",
+      "scientific_name": "Alisma plantago-aquatica",
+      "genus": "Alisma",
+      "family": "Alismataceae",
+      "weed_type": "aquatic",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "hualtata",
+      "common_name": "Hualtata",
+      "scientific_name": "Alisma spp.",
+      "genus": "Alisma",
+      "family": "Alismataceae",
+      "weed_type": "aquatic",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "allium_vineale",
+      "common_name": "Pasto ajo",
+      "scientific_name": "Allium vineale",
+      "genus": "Allium",
+      "family": "Amaryllidaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "ambrosia",
+      "common_name": "Ambrosia",
+      "scientific_name": "Ambrosia artemisiifolia",
+      "genus": "Ambrosia",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "ammi_visnaga",
+      "common_name": "Visnaga",
+      "scientific_name": "Ammi visnaga",
+      "genus": "Ammi",
+      "family": "Apiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "amsinckia_calcyna",
+      "common_name": "Ortiguilla",
+      "scientific_name": "Amsinckia calcyna",
+      "genus": "Amsinckia",
+      "family": "Boraginaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "anagallis_arvensis",
+      "common_name": "Pimpinela",
+      "scientific_name": "Anagallis arvensis",
+      "genus": "Anagallis",
+      "family": "Primulaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "anagallis_arvensis_caerulea",
+      "common_name": "Pimpinela azul",
+      "scientific_name": "Anagallis arvensis ssp. caerulea",
+      "genus": "Anagallis",
+      "family": "Primulaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "anoda_cristata",
+      "common_name": "Malvilla",
+      "scientific_name": "Anoda cristata",
+      "genus": "Anoda",
+      "family": "Malvaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "anthemis_arvensis",
+      "common_name": "Manzanillón hediondo",
+      "scientific_name": "Anthemis arvensis",
+      "genus": "Anthemis",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "anthemis_cotula",
+      "common_name": "Manzanillón",
+      "scientific_name": "Anthemis cotula",
+      "genus": "Anthemis",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "anthoxanthum_odoratum",
+      "common_name": "Pasto oloroso",
+      "scientific_name": "Anthoxanthum odoratum",
+      "genus": "Anthoxanthum",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "aphanes",
+      "common_name": "Aphanes",
+      "scientific_name": "Aphanes arvensis",
+      "genus": "Aphanes",
+      "family": "Rosaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "apium_nodiflorum",
+      "common_name": "Apio",
+      "scientific_name": "Apium nodiflorum",
+      "genus": "Apium",
+      "family": "Apiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "arctium_minus",
+      "common_name": "Tampago",
+      "scientific_name": "Arctium minus",
+      "genus": "Arctium",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "argemone_spp",
+      "common_name": "Cardo blanco",
+      "scientific_name": "Argemone spp.",
+      "genus": "Argemone",
+      "family": "Papaveraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "maqui",
+      "common_name": "Maqui",
+      "scientific_name": "Aristotelia chilensis",
+      "genus": "Aristotelia",
+      "family": "Elaeocarpaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "arrhenatherum_elatius",
+      "common_name": "Pasto cebolla",
+      "scientific_name": "Arrhenatherum elatius",
+      "genus": "Arrhenatherum",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "astragalus_berterianus",
+      "common_name": "Yerba loca",
+      "scientific_name": "Astragalus berterianus",
+      "genus": "Astragalus",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "romerillo",
+      "common_name": "Romerillo",
+      "scientific_name": "Baccharis spp.",
+      "genus": "Baccharis",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "bauto",
+      "common_name": "Bauto",
+      "scientific_name": "Baccharis vernalis",
+      "genus": "Baccharis",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "bellardia_trixago",
+      "common_name": "Bellardia",
+      "scientific_name": "Bellardia trixago",
+      "genus": "Bellardia",
+      "family": "Orobanchaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "bellis_perennis",
+      "common_name": "Margarita de los prados",
+      "scientific_name": "Bellis perennis",
+      "genus": "Bellis",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "bidens_aurea",
+      "common_name": "Falso té",
+      "scientific_name": "Bidens aurea",
+      "genus": "Bidens",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "amor_seco",
+      "common_name": "Amor seco",
+      "scientific_name": "Bidens pilosa",
+      "genus": "Bidens",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "brassica_nigra",
+      "common_name": "Mostaza negra",
+      "scientific_name": "Brassica nigra",
+      "genus": "Brassica",
+      "family": "Brassicaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "yuyo",
+      "common_name": "Yuyo",
+      "scientific_name": "Brassica rapa",
+      "genus": "Brassica",
+      "family": "Brassicaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "briza_maxima",
+      "common_name": "Tembladera",
+      "scientific_name": "Briza maxima",
+      "genus": "Briza",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "briza_minor",
+      "common_name": "Tembladerilla",
+      "scientific_name": "Briza minor",
+      "genus": "Briza",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "calandrina_compressa",
+      "common_name": "Lengua de serpiente",
+      "scientific_name": "Calandrina compressa",
+      "genus": "Calandrina",
+      "family": "Montiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "calystegia_sepium",
+      "common_name": "Suspiro",
+      "scientific_name": "Calystegia sepium",
+      "genus": "Calystegia",
+      "family": "Convolvulaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "bolsa_del_pastor",
+      "common_name": "Bolsa del pastor",
+      "scientific_name": "Capsella bursa-pastoris",
+      "genus": "Capsella",
+      "family": "Brassicaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "berro_silvestre",
+      "common_name": "Berro silvestre",
+      "scientific_name": "Cardamine hirsuta",
+      "genus": "Cardamine",
+      "family": "Brassicaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cardaria",
+      "common_name": "Cardaria",
+      "scientific_name": "Cardaria draba",
+      "genus": "Cardaria",
+      "family": "Brassicaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cardo",
+      "common_name": "Cardo",
+      "scientific_name": "Carduus spp.",
+      "genus": "Carduus",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cardilla",
+      "common_name": "Cardilla",
+      "scientific_name": "Carthamus lanatus",
+      "genus": "Carthamus",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cenchrus_myosuroides",
+      "common_name": "Dicha",
+      "scientific_name": "Cenchrus myosuroides",
+      "genus": "Cenchrus",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "centaurea_calcitrapa",
+      "common_name": "Cizaña",
+      "scientific_name": "Centaurea calcitrapa",
+      "genus": "Centaurea",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "centaurea_melitensis",
+      "common_name": "Cizaña",
+      "scientific_name": "Centaurea melitensis",
+      "genus": "Centaurea",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "centaurea_solstitialis",
+      "common_name": "Cardo amarillo",
+      "scientific_name": "Centaurea solstitialis",
+      "genus": "Centaurea",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cerastium_fontanum",
+      "common_name": "Oreja de ratón",
+      "scientific_name": "Cerastium fontanum",
+      "genus": "Cerastium",
+      "family": "Caryophyllaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cerastio",
+      "common_name": "Cerastio",
+      "scientific_name": "Cerastium spp.",
+      "genus": "Cerastium",
+      "family": "Caryophyllaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "palqui",
+      "common_name": "Palqui",
+      "scientific_name": "Cestrum parqui",
+      "genus": "Cestrum",
+      "family": "Solanaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "chamomilla_suaveolens",
+      "common_name": "Manzanilla",
+      "scientific_name": "Chamomilla suaveolens",
+      "genus": "Chamomilla",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "achicoria",
+      "common_name": "Achicoria",
+      "scientific_name": "Cichorium intybus",
+      "genus": "Cichorium",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cardo_de_canada",
+      "common_name": "Cardo de Canadá",
+      "scientific_name": "Cirsium arvense",
+      "genus": "Cirsium",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cardo_negro",
+      "common_name": "Cardo negro",
+      "scientific_name": "Cirsium vulgare",
+      "genus": "Cirsium",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "coleostephus_myconis",
+      "common_name": "Margarita amarilla",
+      "scientific_name": "Coleostephus myconis",
+      "genus": "Coleostephus",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cicuta",
+      "common_name": "Cicuta",
+      "scientific_name": "Conium maculatum",
+      "genus": "Conium",
+      "family": "Apiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "correhuela",
+      "common_name": "Correhuela",
+      "scientific_name": "Convolvulus arvensis",
+      "genus": "Convolvulus",
+      "family": "Convolvulaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "coronopus_didymus",
+      "common_name": "Hierba hedionda",
+      "scientific_name": "Coronopus didymus",
+      "genus": "Coronopus",
+      "family": "Brassicaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cotula_australis",
+      "common_name": "Oreja de oso",
+      "scientific_name": "Cotula australis",
+      "genus": "Cotula",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cotula_coronopifolia",
+      "common_name": "Botón de oro",
+      "scientific_name": "Cotula coronopifolia",
+      "genus": "Cotula",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "crepis",
+      "common_name": "Crepis",
+      "scientific_name": "Crepis capillaris",
+      "genus": "Crepis",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "peumo",
+      "common_name": "Peumo",
+      "scientific_name": "Cryptocarya alba",
+      "genus": "Cryptocarya",
+      "family": "Lauraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cuscuta_spp",
+      "common_name": "Cúscuta",
+      "scientific_name": "Cuscuta spp.",
+      "genus": "Cuscuta",
+      "family": "Convolvulaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cardo_penquero",
+      "common_name": "Cardo penquero",
+      "scientific_name": "Cynara cardunculus",
+      "genus": "Cynara",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cynoglossum_pictum",
+      "common_name": "Trupa",
+      "scientific_name": "Cynoglossum pictum",
+      "genus": "Cynoglossum",
+      "family": "Boraginaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cola_de_zorro",
+      "common_name": "Cola de zorro",
+      "scientific_name": "Cynosurus echinatus",
+      "genus": "Cynosurus",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cortadera",
+      "common_name": "Cortadera",
+      "scientific_name": "Cyperus difformis",
+      "genus": "Cyperus",
+      "family": "Cyperaceae",
+      "weed_type": "sedge",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "chufa",
+      "common_name": "Chufa",
+      "scientific_name": "Cyperus esculentus",
+      "genus": "Cyperus",
+      "family": "Cyperaceae",
+      "weed_type": "sedge",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "chufa_purpura",
+      "common_name": "Chufa púrpura",
+      "scientific_name": "Cyperus rotundus",
+      "genus": "Cyperus",
+      "family": "Cyperaceae",
+      "weed_type": "sedge",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cytisus_scoparius",
+      "common_name": "Retamo de escobas",
+      "scientific_name": "Cytisus scoparius",
+      "genus": "Cytisus",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cytisus_striatus",
+      "common_name": "Retamo",
+      "scientific_name": "Cytisus striatus",
+      "genus": "Cytisus",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "dactylis_glomerata",
+      "common_name": "Pasto ovillo",
+      "scientific_name": "Dactylis glomerata",
+      "genus": "Dactylis",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "datura_ferox",
+      "common_name": "Chamico amarillo",
+      "scientific_name": "Datura ferox",
+      "genus": "Datura",
+      "family": "Solanaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "chamico",
+      "common_name": "Chamico",
+      "scientific_name": "Datura stramonium",
+      "genus": "Datura",
+      "family": "Solanaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "zanahoria",
+      "common_name": "Zanahoria",
+      "scientific_name": "Daucus carota",
+      "genus": "Daucus",
+      "family": "Apiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "dianthus_armeria",
+      "common_name": "Dianthus",
+      "scientific_name": "Dianthus armeria",
+      "genus": "Dianthus",
+      "family": "Caryophyllaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "dichondra_sericea",
+      "common_name": "Oreja de ratón",
+      "scientific_name": "Dichondra sericea",
+      "genus": "Dichondra",
+      "family": "Convolvulaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "digitalis_purpurea",
+      "common_name": "Dedalera",
+      "scientific_name": "Digitalis purpurea",
+      "genus": "Digitalis",
+      "family": "Plantaginaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "distichlis_spicata",
+      "common_name": "Grama brava",
+      "scientific_name": "Distichlis spicata",
+      "genus": "Distichlis",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "echium_plantagineum",
+      "common_name": "Hierba azul",
+      "scientific_name": "Echium plantagineum",
+      "genus": "Echium",
+      "family": "Boraginaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "echium_vulgare",
+      "common_name": "Hierba azul",
+      "scientific_name": "Echium vulgare",
+      "genus": "Echium",
+      "family": "Boraginaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "eleocharis_palustris",
+      "common_name": "Quilmén",
+      "scientific_name": "Eleocharis palustris",
+      "genus": "Eleocharis",
+      "family": "Cyperaceae",
+      "weed_type": "sedge",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "elitrigia_repens",
+      "common_name": "Agropiro",
+      "scientific_name": "Elitrigia repens",
+      "genus": "Elitrigia",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "epilobium",
+      "common_name": "Epilobium",
+      "scientific_name": "Epilobium ciliatum",
+      "genus": "Epilobium",
+      "family": "Onagraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "equisetum_bogotense",
+      "common_name": "Cola de yegua",
+      "scientific_name": "Equisetum bogotense",
+      "genus": "Equisetum",
+      "family": "Equisetaceae",
+      "weed_type": "fern",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "equisetum_giganteum",
+      "common_name": "Hierba de platero",
+      "scientific_name": "Equisetum giganteum",
+      "genus": "Equisetum",
+      "family": "Equisetaceae",
+      "weed_type": "fern",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "eragrostis_virescens",
+      "common_name": "Pasto amoroso",
+      "scientific_name": "Eragrostis virescens",
+      "genus": "Eragrostis",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "alfilerillo",
+      "common_name": "Alfilerillo",
+      "scientific_name": "Erodium spp.",
+      "genus": "Erodium",
+      "family": "Geraniaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "eschscholzia_californica",
+      "common_name": "Dedal de oro",
+      "scientific_name": "Eschscholzia californica",
+      "genus": "Eschscholzia",
+      "family": "Papaveraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "euphorbia_helioscopia",
+      "common_name": "Pichoga",
+      "scientific_name": "Euphorbia helioscopia",
+      "genus": "Euphorbia",
+      "family": "Euphorbiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "euphorbia_lathyris",
+      "common_name": "Mata ratones",
+      "scientific_name": "Euphorbia lathyris",
+      "genus": "Euphorbia",
+      "family": "Euphorbiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "euphorbia_maculata",
+      "common_name": "Pichoga manchada",
+      "scientific_name": "Euphorbia maculata",
+      "genus": "Euphorbia",
+      "family": "Euphorbiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "euphorbia_ovalifolia",
+      "common_name": "Pichoguilla",
+      "scientific_name": "Euphorbia ovalifolia",
+      "genus": "Euphorbia",
+      "family": "Euphorbiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "euphorbia_peplus",
+      "common_name": "Pichoga",
+      "scientific_name": "Euphorbia peplus",
+      "genus": "Euphorbia",
+      "family": "Euphorbiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "euphorbia_platyphyllos",
+      "common_name": "Pichoga",
+      "scientific_name": "Euphorbia platyphyllos",
+      "genus": "Euphorbia",
+      "family": "Euphorbiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "euphorbia_prostrata",
+      "common_name": "Pichoga postrada",
+      "scientific_name": "Euphorbia prostrata",
+      "genus": "Euphorbia",
+      "family": "Euphorbiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "euphorbia_serpens",
+      "common_name": "Pichoga perenne",
+      "scientific_name": "Euphorbia serpens",
+      "genus": "Euphorbia",
+      "family": "Euphorbiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "pichoga",
+      "common_name": "Pichoga",
+      "scientific_name": "Euphorbia spp.",
+      "genus": "Euphorbia",
+      "family": "Euphorbiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "enredadera",
+      "common_name": "Enredadera",
+      "scientific_name": "Fallopia convolvulus",
+      "genus": "Fallopia",
+      "family": "Polygonaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "porotillo",
+      "common_name": "Porotillo",
+      "scientific_name": "Fallopia convolvulus",
+      "genus": "Fallopia",
+      "family": "Polygonaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "foeniculum_vulgare",
+      "common_name": "Hinojo",
+      "scientific_name": "Foeniculum vulgare",
+      "genus": "Foeniculum",
+      "family": "Apiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "fumaria_agraria",
+      "common_name": "Hierba de la culebra",
+      "scientific_name": "Fumaria agraria",
+      "genus": "Fumaria",
+      "family": "Papaveraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "fumaria_capreolata",
+      "common_name": "Hierba de la culebra",
+      "scientific_name": "Fumaria capreolata",
+      "genus": "Fumaria",
+      "family": "Papaveraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "fumaria_parviflora",
+      "common_name": "Hierba de la culebra",
+      "scientific_name": "Fumaria parviflora",
+      "genus": "Fumaria",
+      "family": "Papaveraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "hierba_de_la_culebra",
+      "common_name": "Hierba de la culebra",
+      "scientific_name": "Fumaria spp.",
+      "genus": "Fumaria",
+      "family": "Papaveraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "galega",
+      "common_name": "Galega",
+      "scientific_name": "Galega officinalis",
+      "genus": "Galega",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "galinsoga_parviflora",
+      "common_name": "Pacoyuyo",
+      "scientific_name": "Galinsoga parviflora",
+      "genus": "Galinsoga",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "lengua_de_gato",
+      "common_name": "Lengua de gato",
+      "scientific_name": "Galium aparine",
+      "genus": "Galium",
+      "family": "Rubiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "genista_monspessulana",
+      "common_name": "Retamillo",
+      "scientific_name": "Genista monspessulana",
+      "genus": "Genista",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "corecore",
+      "common_name": "Core-Core",
+      "scientific_name": "Geranium core-core",
+      "genus": "Geranium",
+      "family": "Geraniaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "geranium_dissectum",
+      "common_name": "Geranium",
+      "scientific_name": "Geranium dissectum",
+      "genus": "Geranium",
+      "family": "Geraniaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "geranium_molle",
+      "common_name": "Geranium silvestre",
+      "scientific_name": "Geranium molle",
+      "genus": "Geranium",
+      "family": "Geraniaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "helianthus_tuberosus",
+      "common_name": "Topinambur",
+      "scientific_name": "Helianthus tuberosus",
+      "genus": "Helianthus",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "heliotropium_curassavicum",
+      "common_name": "Jaboncillo",
+      "scientific_name": "Heliotropium curassavicum",
+      "genus": "Heliotropium",
+      "family": "Boraginaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "hirschfeldia_incana",
+      "common_name": "Mostacilla",
+      "scientific_name": "Hirschfeldia incana",
+      "genus": "Hirschfeldia",
+      "family": "Brassicaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "pasto_miel",
+      "common_name": "Pasto miel",
+      "scientific_name": "Holcus lanatus",
+      "genus": "Holcus",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cebadilla",
+      "common_name": "Cebadilla",
+      "scientific_name": "Hordeum murinum",
+      "genus": "Hordeum",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "hypericum_perforatum",
+      "common_name": "Hierba de San Juan",
+      "scientific_name": "Hypericum perforatum",
+      "genus": "Hypericum",
+      "family": "Hypericaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "suspiro",
+      "common_name": "Suspiro",
+      "scientific_name": "Ipomoea purpurea",
+      "genus": "Ipomoea",
+      "family": "Convolvulaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "juncus_bufonius",
+      "common_name": "Junquillo",
+      "scientific_name": "Juncus bufonius",
+      "genus": "Juncus",
+      "family": "Juncaceae",
+      "weed_type": "sedge",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "juncus_effusus",
+      "common_name": "Junquillo perenne",
+      "scientific_name": "Juncus effusus",
+      "genus": "Juncus",
+      "family": "Juncaceae",
+      "weed_type": "sedge",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "juncus_imbricatus",
+      "common_name": "Junquillo",
+      "scientific_name": "Juncus imbricatus",
+      "genus": "Juncus",
+      "family": "Juncaceae",
+      "weed_type": "sedge",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "juncus_procerus",
+      "common_name": "Junquillo",
+      "scientific_name": "Juncus procerus",
+      "genus": "Juncus",
+      "family": "Juncaceae",
+      "weed_type": "sedge",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "junquillo",
+      "common_name": "Junquillo",
+      "scientific_name": "Juncus sp.",
+      "genus": "Juncus",
+      "family": "Juncaceae",
+      "weed_type": "sedge",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "kickxia_elatine",
+      "common_name": "Alfrombrilla",
+      "scientific_name": "Kickxia elatine",
+      "genus": "Kickxia",
+      "family": "Plantaginaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "gallito",
+      "common_name": "Gallito",
+      "scientific_name": "Lamium amplexicaule",
+      "genus": "Lamium",
+      "family": "Lamiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "lapsana",
+      "common_name": "Lapsana",
+      "scientific_name": "Lapsana communis",
+      "genus": "Lapsana",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "chinilla",
+      "common_name": "Chinilla",
+      "scientific_name": "Leontodon saxatilis",
+      "genus": "Leontodon",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "margarita",
+      "common_name": "Margarita",
+      "scientific_name": "Leucanthemum vulgare",
+      "genus": "Leucanthemum",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "linacilla",
+      "common_name": "Linacilla",
+      "scientific_name": "Linaria vulgaris",
+      "genus": "Linaria",
+      "family": "Plantaginaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "litre",
+      "common_name": "Litre",
+      "scientific_name": "Lithraea caustica",
+      "genus": "Lithraea",
+      "family": "Anacardiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "lotus_corniculatus",
+      "common_name": "Lotera",
+      "scientific_name": "Lotus corniculatus",
+      "genus": "Lotus",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "lotus_tenuis",
+      "common_name": "Lotera de hoja angosta",
+      "scientific_name": "Lotus tenuis",
+      "genus": "Lotus",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "ludwigia_peploides",
+      "common_name": "Pasto de la rana",
+      "scientific_name": "Ludwigia peploides",
+      "genus": "Ludwigia",
+      "family": "Onagraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "lythrum_hyssopifolia",
+      "common_name": "Romerillo",
+      "scientific_name": "Lythrum hyssopifolia",
+      "genus": "Lythrum",
+      "family": "Lythraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "madia_sativa",
+      "common_name": "Meloza",
+      "scientific_name": "Madia sativa",
+      "genus": "Madia",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "malvilla",
+      "common_name": "Malvilla",
+      "scientific_name": "Malva parviflora",
+      "genus": "Malva",
+      "family": "Malvaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "malva",
+      "common_name": "Malva",
+      "scientific_name": "Malva spp.",
+      "genus": "Malva",
+      "family": "Malvaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "marrubium_vulgare",
+      "common_name": "Hierba aromática",
+      "scientific_name": "Marrubium vulgare",
+      "genus": "Marrubium",
+      "family": "Lamiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "manzanilla_blanca",
+      "common_name": "Manzanilla blanca",
+      "scientific_name": "Matricaria chamomilla",
+      "genus": "Matricaria",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "manzanilla",
+      "common_name": "Manzanilla",
+      "scientific_name": "Matricaria spp.",
+      "genus": "Matricaria",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "medicago_lupulina",
+      "common_name": "Hualputra",
+      "scientific_name": "Medicago lupulina",
+      "genus": "Medicago",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "medicago_minima",
+      "common_name": "Hualputra chica",
+      "scientific_name": "Medicago minima",
+      "genus": "Medicago",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "medicago_polymorpha",
+      "common_name": "Alfalfa chilota",
+      "scientific_name": "Medicago polymorpha",
+      "genus": "Medicago",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "alfalfa",
+      "common_name": "Alfalfa",
+      "scientific_name": "Medicago sativa",
+      "genus": "Medicago",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "melilotus_albus",
+      "common_name": "Trebillo",
+      "scientific_name": "Melilotus albus",
+      "genus": "Melilotus",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "melilotus_indicus",
+      "common_name": "Serradilla",
+      "scientific_name": "Melilotus indicus",
+      "genus": "Melilotus",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "melissa_officinalis",
+      "common_name": "Toronjil",
+      "scientific_name": "Melissa officinalis",
+      "genus": "Melissa",
+      "family": "Lamiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "mentha_spp",
+      "common_name": "Menta",
+      "scientific_name": "Mentha spp.",
+      "genus": "Mentha",
+      "family": "Lamiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "modiola_caroliniana",
+      "common_name": "Pila-Pila",
+      "scientific_name": "Modiola caroliniana",
+      "genus": "Modiola",
+      "family": "Malvaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "mollugo_verticillata",
+      "common_name": "Alfombra verde",
+      "scientific_name": "Mollugo verticillata",
+      "genus": "Mollugo",
+      "family": "Molluginaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "nicotiana_acuminata",
+      "common_name": "Tabaco del diablo",
+      "scientific_name": "Nicotiana acuminata",
+      "genus": "Nicotiana",
+      "family": "Solanaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "nicotiana_glauca",
+      "common_name": "Tabaco arbustivo",
+      "scientific_name": "Nicotiana glauca",
+      "genus": "Nicotiana",
+      "family": "Solanaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "oryza_sativa",
+      "common_name": "Arroz rojo",
+      "scientific_name": "Oryza sativa",
+      "genus": "Oryza",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "oxalis_corniculata",
+      "common_name": "Hierba de la perdiz",
+      "scientific_name": "Oxalis corniculata",
+      "genus": "Oxalis",
+      "family": "Oxalidaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "oxalis_micrantha",
+      "common_name": "Vinagrillo",
+      "scientific_name": "Oxalis micrantha",
+      "genus": "Oxalis",
+      "family": "Oxalidaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "oxalis_pes_caprae",
+      "common_name": "Ranúnculo de bermuda",
+      "scientific_name": "Oxalis pes-caprae",
+      "genus": "Oxalis",
+      "family": "Oxalidaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "oxalis_valdiviensis",
+      "common_name": "Culle",
+      "scientific_name": "Oxalis valdiviensis",
+      "genus": "Oxalis",
+      "family": "Oxalidaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "pasto_de_la_perdiz",
+      "common_name": "Pasto de la perdiz",
+      "scientific_name": "Panicum capillare",
+      "genus": "Panicum",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "amapola",
+      "common_name": "Amapola",
+      "scientific_name": "Papaver rhoeas",
+      "genus": "Papaver",
+      "family": "Papaveraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "parietaria_judaica",
+      "common_name": "Parietaria",
+      "scientific_name": "Parietaria judaica",
+      "genus": "Parietaria",
+      "family": "Urticaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "pastinaca_sativa",
+      "common_name": "Apio del campo",
+      "scientific_name": "Pastinaca sativa",
+      "genus": "Pastinaca",
+      "family": "Apiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "capuli",
+      "common_name": "Capulí",
+      "scientific_name": "Physalis spp.",
+      "genus": "Physalis",
+      "family": "Solanaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "buglosa",
+      "common_name": "Buglosa",
+      "scientific_name": "Picris echioides",
+      "genus": "Picris",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "pitraea_cuneato_ovata",
+      "common_name": "Papilla",
+      "scientific_name": "Pitraea cuneato-ovata",
+      "genus": "Pitraea",
+      "family": "Verbenaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "plagiobothrys_fulvus",
+      "common_name": "Pegajosa",
+      "scientific_name": "Plagiobothrys fulvus",
+      "genus": "Plagiobothrys",
+      "family": "Boraginaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "plantago_lanceolata",
+      "common_name": "Siete venas",
+      "scientific_name": "Plantago lanceolata",
+      "genus": "Plantago",
+      "family": "Plantaginaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "llanten",
+      "common_name": "Llantén",
+      "scientific_name": "Plantago major",
+      "genus": "Plantago",
+      "family": "Plantaginaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "siete_venas",
+      "common_name": "Siete venas",
+      "scientific_name": "Plantago spp.",
+      "genus": "Plantago",
+      "family": "Plantaginaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "pluchea_absinthioides",
+      "common_name": "Peril",
+      "scientific_name": "Pluchea absinthioides",
+      "genus": "Pluchea",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "polycarpon_tetraphyllum",
+      "common_name": "Muchas semillas",
+      "scientific_name": "Polycarpon tetraphyllum",
+      "genus": "Polycarpon",
+      "family": "Caryophyllaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "polygonum_aviculare",
+      "common_name": "Sanguinaria",
+      "scientific_name": "Polygonum aviculare",
+      "genus": "Polygonum",
+      "family": "Polygonaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "polygonum_hydropiperoides",
+      "common_name": "Duraznillo",
+      "scientific_name": "Polygonum hydropiperoides",
+      "genus": "Polygonum",
+      "family": "Polygonaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "duraznillo_anual",
+      "common_name": "Duraznillo anual",
+      "scientific_name": "Polygonum lapathifolium",
+      "genus": "Polygonum",
+      "family": "Polygonaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "duraznillo",
+      "common_name": "Duraznillo",
+      "scientific_name": "Polygonum persicaria",
+      "genus": "Polygonum",
+      "family": "Polygonaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "verdolaga",
+      "common_name": "Verdolaga",
+      "scientific_name": "Portulaca oleracea",
+      "genus": "Portulaca",
+      "family": "Portulacaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "potentilla_reptans",
+      "common_name": "Falsa frutillita",
+      "scientific_name": "Potentilla reptans",
+      "genus": "Potentilla",
+      "family": "Rosaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "hierba_mora",
+      "common_name": "Hierba Mora",
+      "scientific_name": "Prunella vulgaris",
+      "genus": "Prunella",
+      "family": "Lamiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "ranunculus_arvensis",
+      "common_name": "Botón de oro",
+      "scientific_name": "Ranunculus arvensis",
+      "genus": "Ranunculus",
+      "family": "Ranunculaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "ranunculus_muricatus",
+      "common_name": "Centella",
+      "scientific_name": "Ranunculus muricatus",
+      "genus": "Ranunculus",
+      "family": "Ranunculaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "ranunculus_parviflorus",
+      "common_name": "Falsa pila-pila",
+      "scientific_name": "Ranunculus parviflorus",
+      "genus": "Ranunculus",
+      "family": "Ranunculaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "boton_de_oro",
+      "common_name": "Botón de oro",
+      "scientific_name": "Ranunculus repens",
+      "genus": "Ranunculus",
+      "family": "Ranunculaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "rapistro",
+      "common_name": "Rapistro",
+      "scientific_name": "Rapistrum rugosum",
+      "genus": "Rapistrum",
+      "family": "Brassicaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "ricinus_communis",
+      "common_name": "Higuerilla",
+      "scientific_name": "Ricinus communis",
+      "genus": "Ricinus",
+      "family": "Euphorbiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "pata_de_laucha",
+      "common_name": "Pata de laucha",
+      "scientific_name": "Rorippa sylvestris",
+      "genus": "Rorippa",
+      "family": "Brassicaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "mosqueta",
+      "common_name": "Mosqueta",
+      "scientific_name": "Rosa rubiginosa",
+      "genus": "Rosa",
+      "family": "Rosaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "rubus_constrictus",
+      "common_name": "Murra",
+      "scientific_name": "Rubus constrictus",
+      "genus": "Rubus",
+      "family": "Rosaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "zarzamora",
+      "common_name": "Zarzamora",
+      "scientific_name": "Rubus ulmifolius",
+      "genus": "Rubus",
+      "family": "Rosaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "vinagrillo",
+      "common_name": "Vinagrillo",
+      "scientific_name": "Rumex acetosella",
+      "genus": "Rumex",
+      "family": "Polygonaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "lengua_de_vaca",
+      "common_name": "Lengua de vaca",
+      "scientific_name": "Rumex crispus",
+      "genus": "Rumex",
+      "family": "Polygonaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "sagittaria_montevidensis",
+      "common_name": "Lengua de vaca",
+      "scientific_name": "Sagittaria montevidensis",
+      "genus": "Sagittaria",
+      "family": "Alismataceae",
+      "weed_type": "aquatic",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cardo_ruso",
+      "common_name": "Cardo ruso",
+      "scientific_name": "Salsola kali",
+      "genus": "Salsola",
+      "family": "Amaranthaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "saponaria_officinalis",
+      "common_name": "Jabonera",
+      "scientific_name": "Saponaria officinalis",
+      "genus": "Saponaria",
+      "family": "Caryophyllaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "pasto_cabezon",
+      "common_name": "Pasto cabezón",
+      "scientific_name": "Schoenoplectus mucronatus",
+      "genus": "Schoenoplectus",
+      "family": "Cyperaceae",
+      "weed_type": "sedge",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "scirpus_californicus",
+      "common_name": "Estoquilla",
+      "scientific_name": "Scirpus californicus",
+      "genus": "Scirpus",
+      "family": "Cyperaceae",
+      "weed_type": "sedge",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "scleranthus_annuus",
+      "common_name": "Rosetilla",
+      "scientific_name": "Scleranthus annuus",
+      "genus": "Scleranthus",
+      "family": "Caryophyllaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "centeno_voluntario",
+      "common_name": "Centeno voluntario",
+      "scientific_name": "Secale cereale",
+      "genus": "Secale",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "azulillo",
+      "common_name": "Azulillo",
+      "scientific_name": "Sherardia arvensis",
+      "genus": "Sherardia",
+      "family": "Rubiaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "sida_rhombifolia",
+      "common_name": "Sida",
+      "scientific_name": "Sida rhombifolia",
+      "genus": "Sida",
+      "family": "Malvaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "sida_spinosa",
+      "common_name": "Sidia pubescente",
+      "scientific_name": "Sida spinosa",
+      "genus": "Sida",
+      "family": "Malvaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "calabacillo",
+      "common_name": "Calabacillo",
+      "scientific_name": "Silene gallica",
+      "genus": "Silene",
+      "family": "Caryophyllaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "cardo_mariano",
+      "common_name": "Cardo mariano",
+      "scientific_name": "Silybum marianum",
+      "genus": "Silybum",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "mostaza",
+      "common_name": "Mostaza",
+      "scientific_name": "Sinapis arvensis",
+      "genus": "Sinapis",
+      "family": "Brassicaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "sisymbrium_murale",
+      "common_name": "Mostacilla",
+      "scientific_name": "Sisymbrium murale",
+      "genus": "Sisymbrium",
+      "family": "Brassicaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "mostacilla",
+      "common_name": "Mostacilla",
+      "scientific_name": "Sisymbrium officinale",
+      "genus": "Sisymbrium",
+      "family": "Brassicaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "solidago_chilensis",
+      "common_name": "Huellen",
+      "scientific_name": "Solidago chilensis",
+      "genus": "Solidago",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "pasto_pinito",
+      "common_name": "Pasto pinito",
+      "scientific_name": "Spergula arvensis",
+      "genus": "Spergula",
+      "family": "Caryophyllaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "spergula_rubra",
+      "common_name": "Pasto pinito rosado",
+      "scientific_name": "Spergula rubra",
+      "genus": "Spergula",
+      "family": "Caryophyllaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "quilloi_quilloi",
+      "common_name": "Quilloi-quilloi",
+      "scientific_name": "Stellaria media",
+      "genus": "Stellaria",
+      "family": "Caryophyllaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "diente_de_leon",
+      "common_name": "Diente de león",
+      "scientific_name": "Taraxacum officinale",
+      "genus": "Taraxacum",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "retamilla",
+      "common_name": "Retamilla",
+      "scientific_name": "Teline monspessulana",
+      "genus": "Teline",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "trebol_blanco",
+      "common_name": "Trébol blanco",
+      "scientific_name": "Trifolium repens",
+      "genus": "Trifolium",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "trebol",
+      "common_name": "Trébol",
+      "scientific_name": "Trifolium spp.",
+      "genus": "Trifolium",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "totora",
+      "common_name": "Totora",
+      "scientific_name": "Typha spp.",
+      "genus": "Typha",
+      "family": "Typhaceae",
+      "weed_type": "aquatic",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "espinillo",
+      "common_name": "Espinillo",
+      "scientific_name": "Ulex europaeus",
+      "genus": "Ulex",
+      "family": "Fabaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "ortiga",
+      "common_name": "Ortiga",
+      "scientific_name": "Urtica spp.",
+      "genus": "Urtica",
+      "family": "Urticaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "verbascum_blattaria",
+      "common_name": "Hierba del paño",
+      "scientific_name": "Verbascum blattaria",
+      "genus": "Verbascum",
+      "family": "Scrophulariaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "verbascum_thapsus",
+      "common_name": "Hierba del paño",
+      "scientific_name": "Verbascum thapsus",
+      "genus": "Verbascum",
+      "family": "Scrophulariaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "verbascum_virgatum",
+      "common_name": "Hierba del paño",
+      "scientific_name": "Verbascum virgatum",
+      "genus": "Verbascum",
+      "family": "Scrophulariaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "verbena_bonariensis",
+      "common_name": "Verbena",
+      "scientific_name": "Verbena bonariensis",
+      "genus": "Verbena",
+      "family": "Verbenaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "verbena_litoralis",
+      "common_name": "Verbena de lugares húmedos",
+      "scientific_name": "Verbena litoralis",
+      "genus": "Verbena",
+      "family": "Verbenaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "verbena_officinalis",
+      "common_name": "Verbena europea",
+      "scientific_name": "Verbena officinalis",
+      "genus": "Verbena",
+      "family": "Verbenaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "veronica_anagallis_aquatica",
+      "common_name": "No me olvides",
+      "scientific_name": "Veronica anagallis-aquatica",
+      "genus": "Veronica",
+      "family": "Plantaginaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "viola",
+      "common_name": "Viola",
+      "scientific_name": "Viola arvensis",
+      "genus": "Viola",
+      "family": "Violaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "pensamiento",
+      "common_name": "Pensamiento",
+      "scientific_name": "Viola tricolor",
+      "genus": "Viola",
+      "family": "Violaceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "clonqui",
+      "common_name": "Clonqui",
+      "scientific_name": "Xanthium spp.",
+      "genus": "Xanthium",
+      "family": "Asteraceae",
+      "weed_type": "broadleaf",
+      "priority_reason": "standard"
+    },
+    {
+      "weed_id": "maiz_voluntario",
+      "common_name": "Maíz voluntario",
+      "scientific_name": "Zea mays",
+      "genus": "Zea",
+      "family": "Poaceae",
+      "weed_type": "grass",
+      "priority_reason": "standard"
+    }
+  ]
+}
